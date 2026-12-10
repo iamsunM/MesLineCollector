@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>MesLineCollector</AssemblyName>
+    <RootNamespace>MesLineCollector</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- 西门子 S7 PLC 通信协议库 (S7-1200 / S7-1500 / S7-300) -->
+    <PackageReference Include="S7netplus" Version="0.20.0" />
+    <!-- 本地 SQLite 追溯落库 & Excel 报表导出 -->
+    <PackageReference Include="SqlSugarCore" Version="5.1.4.170" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.10" />
+    <PackageReference Include="MiniExcel" Version="1.34.2" />
+    <!-- 结构化日志 -->
+    <PackageReference Include="Serilog" Version="4.1.0" />
+    <PackageReference Include="Serilog.Sinks.File" Version="6.0.0" />
+  </ItemGroup>
+
+</Project>
